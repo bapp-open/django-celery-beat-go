@@ -356,12 +356,17 @@ as a failing golden case.
 ## Releasing
 
 1. Set the new version in `pyproject.toml` and `django_gobeat/__init__.py`.
-2. Tag and push: `git tag v0.2.0 && git push origin v0.2.0`.
+2. Update `CHANGELOG.md` and commit the release changes.
+3. Push the commit and matching tag, for example `v0.2.2`.
 
 The `release` workflow then runs the test-suite, pushes the image to
-`ghcr.io/bapp-open/django-celery-beat-go` (`:0.2.0`, `:0.2`, `:latest`,
+`ghcr.io/bapp-open/django-celery-beat-go` (`:0.2.2`, `:0.2`, `:latest`,
 amd64 + arm64), publishes `django-gobeat` to PyPI (trusted publishing) and
 attaches static binaries to the GitHub release.
+
+## Changelog
+
+See the [release history](https://github.com/bapp-open/django-celery-beat-go/blob/main/CHANGELOG.md) for changes and upgrade notes.
 
 ## Development
 
